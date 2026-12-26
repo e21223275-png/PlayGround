@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Normal Map Workshop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+  <main class="app">
+    <header>
+      <div class="brand"><div class="mark"><span></span></div><div><strong>NORMAL MAP</strong><small>LIGHT LAB</small></div></div>
+      <button id="reset" class="icon-btn" title="Reset scene" aria-label="Reset scene">↻</button>
+    </header>
+
+    <section class="stage">
+      <div class="stage-head"><span class="live-dot"></span><span>LIVE MATERIAL</span><b id="modeLabel">NORMAL ON</b></div>
+      <canvas id="scene" width="720" height="720" aria-label="Interactive lit sphere"></canvas>
+      <div class="light-orb" id="lightOrb"><i></i></div>
+      <div class="stage-foot"><span id="coords">X 0.42 · Y 0.31</span><span>DRAG LIGHT</span></div>
+    </section>
+
+    <section class="controls">
+      <div class="control-row">
+        <label>HEIGHT</label><output id="heightOut">0.72</output>
+        <input id="height" type="range" min="0" max="1" step="0.01" value="0.72" />
+      </div>
+      <div class="control-row">
+        <label>ROUGHNESS</label><output id="roughOut">0.38</output>
+        <input id="roughness" type="range" min="0" max="1" step="0.01" value="0.38" />
+      </div>
+      <div class="switches">
+        <button class="toggle active" id="normalToggle"><span>NORMAL MAP</span><i></i></button>
+        <button class="toggle active" id="gridToggle"><span>GRID</span><i></i></button>
+      </div>
+    </section>
+
+    <nav>
+      <button class="nav-btn active" data-preset="stone"><i class="swatch stone"></i><span>STONE</span></button>
+      <button class="nav-btn" data-preset="metal"><i class="swatch metal"></i><span>METAL</span></button>
+      <button class="nav-btn" data-preset="fabric"><i class="swatch fabric"></i><span>FABRIC</span></button>
+    </nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
